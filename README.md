@@ -1139,6 +1139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/sususaiasusubendera/leetcode/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/sususaiasusubendera/leetcode/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/sususaiasusubendera/leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/sususaiasusubendera/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/sususaiasusubendera/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sususaiasusubendera/leetcode/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/sususaiasusubendera/leetcode/tree/master/0368-largest-divisible-subset) |
@@ -2337,6 +2338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/sususaiasusubendera/leetcode/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/sususaiasusubendera/leetcode/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/sususaiasusubendera/leetcode/tree/master/2533-bitwise-xor-of-all-pairings) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/sususaiasusubendera/leetcode/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
